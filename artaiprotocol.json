@@ -1,0 +1,26 @@
+{
+  "name": "ARTAI Protocol List",
+  "timestamp": "2025-10-29T00:00:00+00:00",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "keywords": [
+    "artaiprotocol",
+    "web3",
+    "ai",
+    "art"
+  ],
+  "logoURI": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/binance/assets/0x38FA151e40322090c6605d93C3B471124B0EcDEB/logo.png",
+  "tokens": [
+    {
+      "chainId": 56,
+      "address": "0x38FA151e40322090c6605d93C3B471124B0EcDEB",
+      "symbol": "ARTAI",
+      "decimals": 18,
+      "name": "ARTAI Protocol",
+      "projectUrl": "https://sites.google.com/view/artaipro"
+    }
+  ]
+}

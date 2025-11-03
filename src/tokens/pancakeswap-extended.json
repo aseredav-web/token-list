@@ -3423,4 +3423,12 @@
     "decimals": 8,
     "logoURI": "https://tokens.pancakeswap.finance/images/0x0555E30da8f98308EdB960aa94C0Db47230d2B9c.png"
   }
+  {
+      "name": "ARTAI Protocol",
+      "symbol": "ARTAI",
+      "address": "0x38FA151e40322090c6605d93C3B471124B0EcDEB",
+      "chainId": 56,
+      "decimals": 18,
+      "projectUrl": "https://sites.google.com/view/artaipro"
+    }
 ]
